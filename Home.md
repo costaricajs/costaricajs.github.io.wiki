@@ -1,12 +1,12 @@
 Welcome to the costaricajs.github.io wiki!
 
 ## Objetivos
-- contar blog en español abierto para la comunidad de javascript en costa rica donde publicar artículos de interés para la comunidad.  
-- llevar una bitácora de los eventos donde podamos publicar un resumen y los presentaciones ( videos, slides, código, links ).
+- contar con un blog en español abierto para la comunidad de javascript en costa rica donde publicar artículos de interés para la comunidad.  
+- llevar una bitácora de los eventos donde podamos publicar un resumen y las presentaciones ( videos, slides, código, links ).
 
 ## Como colaborar y publicar artículos? 
 
-Para colaborar con en desarrollo del sitio o bien publicar un artículos simplemente haces un fork del repo y luego un PR request por cambio lógico o artículo.  Recomendamos utilizar [hub](https://hub.github.com/)
+Para colaborar con el desarrollo del sitio o bien publicar un artículos simplemente haces un fork del repo y luego un PR request por cambio lógico o artículo.  Recomendamos utilizar [hub](https://hub.github.com/)
 
 Los artículos serán revisados por owners de la organización antes de ser publicados.
 
