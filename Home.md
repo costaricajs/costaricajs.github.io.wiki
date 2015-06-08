@@ -6,7 +6,7 @@ Welcome to the costaricajs.github.io wiki!
 
 ## Como colaborar y publicar artículos? 
 
-Para colaborar con el desarrollo del sitio o bien publicar un artículos simplemente haces un fork del repo y luego un PR request por cambio lógico o artículo.  Recomendamos utilizar [hub](https://hub.github.com/)
+Para colaborar con el desarrollo del sitio o bien publicar un artículos simplemente haces un fork del repo y luego un pull request al branch source por cambio lógico o artículo
 
 Los artículos serán revisados por owners de la organización antes de ser publicados.
 
@@ -14,6 +14,6 @@ Si estás interesado en colaborar en el desarrollo del sitio puede ayudar [compl
 
 El sitio esta construido con [hexo](http://hexo.io/), los cambios son realizados en el _branch source_
 
-Si tienes dudas puedes escribir en el [chat de costaricajs](http://costaricajs.slack.com) en slack.
+Si tienes dudas puedes escribir en el [chat de costaricajs](http://costaricajs.slack.com) en slack.  necesitamos implementar esto https://github.com/CostaRicaJS/costaricajs.github.io/issues/10
 
 
